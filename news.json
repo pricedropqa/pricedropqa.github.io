@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T19:11:31.902523+00:00",
+ "updated": "2026-12-19T22:23:23.940411+00:00",
  "sources": {
   "androidpolice": {
    "items": 10,
    "feed": "https://www.androidpolice.com/feed/"
   },
   "xda": {
-   "items": 9,
+   "items": 10,
    "feed": "https://www.xda-developers.com/feed/"
   },
   "9to5mac": {
@@ -18,7 +18,7 @@
    "feed": "https://feeds.feedburner.com/RedmondPie"
   },
   "tomsguide": {
-   "items": 28,
+   "items": 29,
    "feed": "https://www.tomsguide.com/feeds.xml"
   },
   "gn-android": {
@@ -26,11 +26,297 @@
    "feed": "https://news.google.com/rss/search?q=android+phone+OR+samsung+galaxy+OR+google+pixel+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   },
   "gn-iphone": {
-   "items": 35,
+   "items": 34,
    "feed": "https://news.google.com/rss/search?q=iphone+OR+ios+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   }
  },
  "items": [
+  {
+   "id": "c81822f83ea7",
+   "title": "Apple says its Siri team is building the ‘next generation of agents’",
+   "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer…",
+   "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&#038;strip=all&#038;w=1600",
+   "source": "9to5Mac",
+   "sourceId": "9to5mac",
+   "category": "iphone",
+   "published": "2026-12-19T22:11:01+00:00"
+  },
+  {
+   "id": "013033aa7999",
+   "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+   "summary": "The cloud was the one holding back.",
+   "link": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/bambu-studio-p2s-lan-only-mode.jpeg",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T22:00:19+00:00"
+  },
+  {
+   "id": "bbfd12f38f03",
+   "title": "I was my family's help desk until I built them 3 Gemini skills on my Google Drive",
+   "summary": "They asks Gemini before they ask me now",
+   "link": "https://www.androidpolice.com/gemini-skills-google-drive-family/",
+   "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/videoframe_24623.png",
+   "source": "Android Police",
+   "sourceId": "androidpolice",
+   "category": "android",
+   "published": "2026-12-19T22:00:10+00:00"
+  },
+  {
+   "id": "2efe0a186411",
+   "title": "How to watch Texas Tech vs Miami: live stream NCAA college football playoffs 2026/27 from anywhere",
+   "summary": "All the ways to watch Texas Tech live streams from anywhere, but will Thomas Castellanos play in the College Football Playoffs 2026/27 first-round matchup?",
+   "link": "https://www.tomsguide.com/entertainment/sports/texas-tech-vs-miami-ncaa-college-football-playoffs-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/nr3CaEe4kXtGTSLvDRZU2i-1920-80.jpg",
+   "source": "Tom's Guide",
+   "sourceId": "tomsguide",
+   "category": "general",
+   "published": "2026-12-19T22:00:00+00:00"
+  },
+  {
+   "id": "b45f4cf7dae3",
+   "title": "iPhone Buyers Have Until December 21 to File Claims in Apple’s Proposed $250 Million Siri Settlement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWJ3UGdqSzQ4cVJWcERKMUxCT25GTE9odUdWVXNRVzBlTjZjWWhtTzFCbHJpMnVZWElpZTFlb21ZQnFiRWtnWERqYjFtd2ItRnhER3FKQ1ZSeVVGUzRkTnJhRW90d3RIeEt1VHpMWGcyeUNZaW1oS1A5clJsX2hrUWpzYmdvUUd2UUR1NXJrbGEwdDNGWk1UcHNRZGpIcEdiTG5kbzBCbXdnS083SXdySVhvZUxDYkoyZy1Fa01sdXBZSnB1OHhXYmZSd1hROW42N0lJTU93T05SclAxNVJLWU5B?oc=5",
+   "image": null,
+   "source": "Thought Catalog",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T21:53:14+00:00"
+  },
+  {
+   "id": "67d2763dd3c5",
+   "title": "Grok Build can now build iPhone apps without you owning a Mac",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcUozVER5RE5HZ3RuMS1yQXdibXl3YjRqcnFOTTlMT1prcW1xNWk4RWlySVVXZlFxTzFubXJEa0VodDJIMUUyazhSbGpmVTdZdnNKSlJPNVlsN3U0WndXSGxrTHd6YW9nRUFmYWdtVk9reUd2YVdRbEM1blZESDFtU0NLTkxCTm9pX21iX2JVN2xSWlMtTTI0?oc=5",
+   "image": null,
+   "source": "Digital Trends",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T21:31:31+00:00"
+  },
+  {
+   "id": "8f305a905d04",
+   "title": "4 Nvidia settings I wish I’d left alone years ago",
+   "summary": "Let's just say those old habits didn't age well.",
+   "link": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/07/nvidia-app-window-on-monitor.jpg",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T21:30:19+00:00"
+  },
+  {
+   "id": "7a7d623a3466",
+   "title": "Samsung shoppers snap up Galaxy phone for under £70 before Christmas",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWEk5TEtrZ2pZSUlJVEVVaVd5SUNrMDYxSzRrbUNvMjRPd21NVHhPWGpuR01BSjdhbHVIT0xPa1RvQlN6UDdROTdaOF9KVS1ZUDh6U05tUHhJR1FTT2Q3YVh6U2hpNFJWbGQ3NVZlUHRhRWlDUVVZWjFvVGJhQk5PWU00WmhtdnFzQUhvM2lfeGxFNEk4SmVhaTR1dktHcEXSAaQBQVVfeXFMTkZkNnhPbHJOblMyZTlNM1N1dF9UbzIzSmpHa2ZFTDk1WkoxZlludHRYcTZVT2R5cDF1d25PTHl3bURRSExxWGhzQWRTU2FCNHJPS241a0diblFtZDJpOFZybjVuODRCak0zbEVaVE9SNHY4R0wxTkFJYnA4M3Q4d0ZmM0xrNnhMQXdrS0UtbmlKZlpOOG9KQ05zaFFnaEhWZ21vem4?oc=5",
+   "image": null,
+   "source": "Manchester Evening News",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-19T21:30:00+00:00"
+  },
+  {
+   "id": "028032c053c9",
+   "title": "You can now use Claude to make custom iPhone widgets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GQkZCT0RHb240OE95SFpOQ1FHSlVxWjZNVG5VTDBEMk1PeS1IaTlVNy1BR0lIX0FQQy1RaVBoN244amkwR1VJcXBpam8xN1VVYTg3cnkzTDRYejIyRS0wcThQZ24?oc=5",
+   "image": null,
+   "source": "Mashable",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T21:15:21+00:00"
+  },
+  {
+   "id": "e50459b8eca6",
+   "title": "Apple iPhone settlement deadline Monday: Claim up to $95 now",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWV9kbFpIZzlqRDVDQm9ONzFzdTZHczVyMHZxYmpiV0NqV3J2elFuRklQRjRFWm9kd3lsNE50TGl0dFZNUGI2bXJCb2RHTEhVSTVUclZ1Ti16STVqTlFSQ2MyaW9jX2d2clhrbnRjYUZrY1JJSU5hZHhIRlRrNVpYVnhPQklsWUxsTjZhUm1fLUXSAZYBQVVfeXFMTWt3YkJjVTBVRnRNUGltVVZBNFo0M2pRNXU0WTJnQk9DRTR1S2lOTWI3X0FZcVdvOTNxbGJwU3pfZVR4aFdLX1c1RG8xNS1fMU1SSVUzV1c5a2c0UEdGNkk5VE11cVhwRlp0a29oVW9nYkQtQVBSMmdCR3otWlhnemZEOTJUNjVYQUxLZjQxZzRPNEctTDZn?oc=5",
+   "image": null,
+   "source": "LiveNOW from FOX",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T21:05:06+00:00"
+  },
+  {
+   "id": "fac2ad53f13b",
+   "title": "Who dies in Avengers: Doomsday? Every casualty ranked by impact",
+   "summary": "\"Avengers: Doomsday\" hit theaters this weekend, and it's a bloodbath for our favorite heroes. Here are some of the biggest deaths in \"Doomsday.\"",
+   "link": "https://www.tomsguide.com/entertainment/streaming/who-dies-in-avengers-doomsday-every-casualty-ranked-by-impact",
+   "image": "https://cdn.mos.cms.futurecdn.net/WfcAa83BoR5WN6Ke74RZgS-1920-80.jpg",
+   "source": "Tom's Guide",
+   "sourceId": "tomsguide",
+   "category": "general",
+   "published": "2026-12-19T21:01:44+00:00"
+  },
+  {
+   "id": "4d8686aa7c20",
+   "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+   "summary": "J.A.R.V.I.S. has entered the chat",
+   "link": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/openai-skydive-on-macbook.jpeg",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T21:00:19+00:00"
+  },
+  {
+   "id": "8835c8ab5921",
+   "title": "How to Find My iPhone When It’s Lost",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QWGhNb1BUUGZmZ0d3RGRSVWhWa3A1WTRtQlFrMzd6ZVdWS2tWN3hJZDZUckt0d2NtMERwTUFzUEdxNlN3RS1INi00QlBhQXk5eVlvQndCOU9QTGZ2MW15cHJsZ2c?oc=5",
+   "image": null,
+   "source": "Digital Boom",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T20:56:06+00:00"
+  },
+  {
+   "id": "c19a6bab99d4",
+   "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+   "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one…",
+   "link": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+   "source": "9to5Mac",
+   "sourceId": "9to5mac",
+   "category": "iphone",
+   "published": "2026-12-19T20:55:20+00:00"
+  },
+  {
+   "id": "aa8de383ceac",
+   "title": "Deadline nearing for eligible iPhone users to file claim in $250M Apple settlement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmZQeU1mYk1lTndIU2pDbFVic2V3UjZYWXBWeXdOS2s0UXRpaE5HdV8xU09mcXk4Uzh2Q1NGWnA5Nl9uZ3FDZ2tST2lBTm16OWdtc2RXUnZiRFgxR2xMczJiSVdrNEVxQmlPdmdZMXhjOG1kM3Q4cjV0ZGNXOVB5alM1c05Hb1lxTmhsUG5XY0ZCMC1TU3ZGY0p5NlNtZEtTcnhSb2ppNnQxYjZkQ0ZRWUJB?oc=5",
+   "image": null,
+   "source": "wandtv.com",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T20:51:00+00:00"
+  },
+  {
+   "id": "9d9bdc4d700f",
+   "title": "4 3D-printed cases for my ESP32 and Raspberry Pi projects that beat anything I could buy",
+   "summary": "No screws, no glue, and only a few reprints.",
+   "link": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/3d-printed-esp32-cases-parts.jpeg",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T20:30:19+00:00"
+  },
+  {
+   "id": "6496fc486fda",
+   "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+   "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year…",
+   "link": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/health-stats.png?w=1600",
+   "source": "9to5Mac",
+   "sourceId": "9to5mac",
+   "category": "iphone",
+   "published": "2026-12-19T20:30:00+00:00"
+  },
+  {
+   "id": "af9770d4dbca",
+   "title": "Google Pixel Phones May Soon Automatically Record and Take Notes on Every Call",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnZEQmFYZ0p1RGRUODg3SG01V2lfNUtSSmNuWE9zU3NOcXBLUFlmQ0VFa2JaYlBaWGZwVFdQSHRyMkZqRV9VUDNiU0NBLURuMGtyRE1kNGE4UTZud1N2SmxVMW5aaUJGNFNGczlWUTB2RG5lQVE0cFBtRWJEMWlSSTZORkFnSHZVclpYX1l0cFhqUnZMT2YwRjhVckQ?oc=5",
+   "image": null,
+   "source": "Android Headlines",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "8434bb46ca94",
+   "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
+   "summary": "My favorite streaming box came out before streaming boxes.",
+   "link": "https://www.xda-developers.com/original-xbox-xbmc-best-media-center/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/xbmc-laptop-featured.avif",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T20:00:19+00:00"
+  },
+  {
+   "id": "0f74f3a07c6f",
+   "title": "I bought a Pixel for its camera, but these 4 settings won me over",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUZMRkNscUFva3VhWUZRVHZaWDNzalJNN1FlZ3FPVWJsWnhkbVZXM2J2NUJDQlluTW9CdjA2VG5vaXpsVW5MZEtZaUN2XzU4Y2loOUQyREV5VmtXcWZ4b3A4MW9EbnZFUDlpQjFsRG5id0dZMFI2eEFfOGRXZnlDZ05HZXdiTmZiT1VUbEktWXVqNzZ5S1E?oc=5",
+   "image": null,
+   "source": "How-To Geek",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-19T20:00:14+00:00"
+  },
+  {
+   "id": "af42e5b2b7a8",
+   "title": "I tested two open source and private alternatives to Google Calendar; only one stuck around",
+   "summary": "I found my Google Calendar alternative",
+   "link": "https://www.androidpolice.com/calendula-or-fossify-to-replace-to-google-calendar/",
+   "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/calendula-december-week-view.jpg",
+   "source": "Android Police",
+   "sourceId": "androidpolice",
+   "category": "android",
+   "published": "2026-12-19T20:00:10+00:00"
+  },
+  {
+   "id": "f110f9cc003d",
+   "title": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQVplVFR1TXBMYW9UVjI4ZS00NFVYamxZMkQtRXdQUGZHREgzbVlXa3R3aFo2S3Z1ZDFYcUFwa3Zlc0o4MnJvd3BRczZMaGJuSHAtNGRWdjZ0b3FpS0Ztb1RIbHc0VzFJRUxVZVI1X0lhWU1tanExdHVTUV9nSU1IUVRyUUtqZDY1OVBGMEZ5UGw4MER2Q2RIbXN5Q3duUEg4c0NyZWwxbmJMdXR1WFdhN3MyN0MxeXZZTjkzUk9pQXg5Q1JHdHFCQzB4T3M?oc=5",
+   "image": null,
+   "source": "Forbes",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T20:00:02+00:00"
+  },
+  {
+   "id": "8db412308aa5",
+   "title": "T-Mobile is giving away the iPhone 18 Pro or Galaxy S26+ with no trade-in required: How it works",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHRla2tkNl95QjZtSDg0ZEJ1eDE0bDZIUHlqenJkTmxnbXU5R1R2V3lldDJDcG9obldBOUJPeEFnQmNMNXJZVjNfZEtCT1pQU05PNGo2V08zdzNOd2tWTTNfTFlNUXBoaG9MYkdoUC1XZHN0eWNHaFRJTDlTWkJCZFRxcw?oc=5",
+   "image": null,
+   "source": "Mashable",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T19:54:29+00:00"
+  },
+  {
+   "id": "14b93176f335",
+   "title": "I put my Christmas lights on Home Assistant, and they turn on at sunset by themselves",
+   "summary": "The automation took 30 seconds to set up",
+   "link": "https://www.xda-developers.com/christmas-lights-home-assistant-turn-on-at-sunset-by-themselves/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/christmas-lights-smart-plug-2.jpeg",
+   "source": "XDA",
+   "sourceId": "xda",
+   "category": "android",
+   "published": "2026-12-19T19:30:19+00:00"
+  },
+  {
+   "id": "f28b8ed247cc",
+   "title": "Florida teen on probation accused of stealing iPhone, iPad while wearing ankle monitor",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPV09EcVBsQ1VqcDBjV0I2cXdST0VwaUEyd0NScFlDZUdYRXdYenB6aFRGLV9lZG5tcnJHRXdQUTM1UTdMR3YyUnYtZmRDaTRaX2lEZDRGTGZWeDhVTzllRy1vdElqN203NmJlVXJtUXQ3dHg3VWoxTFcyalZTeGdBVFNRUlgybDRwM293X0FMeVlacUZJZW91bUV1RG9DUE9qTjZUTm5JbXRGQ25zMzNxdkY4ZHpjY05SNDNmbndQSlZpMUhmVnhDd3RwUnItMnZoc1JhNzVnb3hxSklIbkx4OHN3YWo1cXUza0p2X0E3UVh2enFadFplSktXVjVwT0dlcUpKbU9EazlDbTliY0RCQ3V5bTBPS0g2M0cxSjVUU0JMeEo5V0VfdWhTSlVGRkJEbXBXLVpLVnZKRU5yOS13NGtHaDlnRVh0bkdGbllSMUljR0pYV0JnM3A2bDhFWEVPaG1Z?oc=5",
+   "image": null,
+   "source": "WPEC",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T19:29:30+00:00"
+  },
+  {
+   "id": "ee7165711202",
+   "title": "5 Disadvantages Of Using Galaxy Buds Live Translation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oNUo1ZHJKRW9ZYlVPVmtheTFfY0Z5alRGV1hYSVZ6NFpWcFdXRlEtb1FpSGo3V1l5ZnlVTGlUVVBwcVhoM0JVN2F1aTVMbzlqYy1XeWg5cWUtZ2Y1dmhzUlZSWTlScTluOHFQcm0wVTVqNU1sNUh6LXFJRQ?oc=5",
+   "image": null,
+   "source": "BGR",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-19T19:17:00+00:00"
+  },
   {
    "id": "88ad43256d15",
    "title": "iPhone Settings Guide: How to Turn Features On and Off",
@@ -55,14 +341,14 @@
   },
   {
    "id": "46f7a52e80a1",
-   "title": "Just Duo It: iPhone Duo At Two Weeks",
+   "title": "Just Duo It: iPhone Duo At Two Weeks ⭐",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzBULXZUdzAzZDNQUGdjWHR1OWxVZzdORnlPM1lFazZBeWNkV2ZIQVdiNW9TRE5aVHNpcC1RQjczd2h6SUR5dndiWGM0LW5vQUNSVGJiWjhZMUhXSzhGM3M3M2V6V2h5RnFYMHhfRElNQklheFlfTDBqUFRYcEdrRExyYWM?oc=5",
    "image": null,
    "source": "Thurrott.com",
    "sourceId": "gn-iphone",
    "category": "iphone",
-   "published": "2026-12-19T18:54:03+00:00"
+   "published": "2026-12-19T18:58:05+00:00"
   },
   {
    "id": "23d0de3757b8",
@@ -85,6 +371,28 @@
    "sourceId": "xda",
    "category": "android",
    "published": "2026-12-19T18:30:19+00:00"
+  },
+  {
+   "id": "3c69b8f9b674",
+   "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5",
+   "image": null,
+   "source": "PCMag",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T18:28:06+00:00"
+  },
+  {
+   "id": "ee44e7a81b52",
+   "title": "Google Pixel 11 vs Pixel 10: Should You Upgrade?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RYXRNNW5ERjFKc1MxejlqLXFPcW1USDAwYnVieDBKV0lfZWRzbF9rQlZJbUJVSm9jYUV0V012WXhMeFZYdU9WenlzaHBwSHZmWFhTeW9VdG5HV2lwTDhidWxiTlhYeWhPaUFJWUN3bkhHekRS?oc=5",
+   "image": null,
+   "source": "Gizmochina",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-19T18:17:06+00:00"
   },
   {
    "id": "96852be9b614",
@@ -129,17 +437,6 @@
    "sourceId": "xda",
    "category": "android",
    "published": "2026-12-19T17:30:20+00:00"
-  },
-  {
-   "id": "ee29056c20f0",
-   "title": "3 pieces of tech their makers abandoned in 2026, and what you can still do with them",
-   "summary": "Don't get rid of tech that is being sunset",
-   "link": "https://www.xda-developers.com/old-pieces-of-tech-and-software-that-are-officially-too-old-for-2026-without-workarounds/",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/ecc-guided-kindle-dashboard.jpg",
-   "source": "XDA",
-   "sourceId": "xda",
-   "category": "android",
-   "published": "2026-12-19T17:01:22+00:00"
   },
   {
    "id": "786043764901",
@@ -230,15 +527,15 @@
    "published": "2026-12-19T16:15:00+00:00"
   },
   {
-   "id": "d3a077ade3de",
-   "title": "5 ESP32 projects that make an old house smarter without opening a single wall",
-   "summary": "ESP32 can introduce smart features to your old appliances",
-   "link": "https://www.xda-developers.com/esp32-projects-make-old-house-smarter-without-opening-walls/",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-on-washer.jpg",
-   "source": "XDA",
-   "sourceId": "xda",
-   "category": "android",
-   "published": "2026-12-19T16:00:20+00:00"
+   "id": "614e151713a3",
+   "title": "Best and worst of iOS 27.3 [ Cult of Mac podcast 46]",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR252dnR5MWRUZUJvdUxrRXpqblNnUlNxVVZScVV4ek1FcWhtUGQwYW5GR2NCb0N6dklmd2xUYkxwc2oyU1hCUndjVDZKcUFhbDVfenNucTJZblM3emh6ZEpzbVVndUhlak5KYVRCdnVCTEZlNl9uTWFveWRNQ0RYcVYwNA?oc=5",
+   "image": null,
+   "source": "Cult of Mac",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-19T16:13:34+00:00"
   },
   {
    "id": "2770d1e3abf6",
@@ -274,17 +571,6 @@
    "published": "2026-12-19T16:00:00+00:00"
   },
   {
-   "id": "fdb984e49bae",
-   "title": "Apple Obsolete Products List: Every iPhone, iPad and Mac",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4ZXp6MC1fUHBiYmIzYVJka3ZqYlNhbE5xSmxaQ01JQ1k2WDRXSTlPNTJqNXFiV2NtN3V4S3c3QmN2UHNRYWhHNlpFTUlTTW5feGNVZEVxNHpRcU5zVmFlM1pqTTE4azVGMFhDdUh1c1FiZmZWblk0?oc=5",
-   "image": null,
-   "source": "Digital Boom",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T15:54:27+00:00"
-  },
-  {
    "id": "2f69ad716df7",
    "title": "Deadline looms for U.S. iPhone owners to claim Apple’s $250 million Siri AI settlement",
    "summary": "",
@@ -294,28 +580,6 @@
    "sourceId": "gn-iphone",
    "category": "iphone",
    "published": "2026-12-19T15:50:37+00:00"
-  },
-  {
-   "id": "3c69b8f9b674",
-   "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5",
-   "image": null,
-   "source": "PCMag",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T15:41:07+00:00"
-  },
-  {
-   "id": "b3a575ef6c1e",
-   "title": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
-   "summary": "I'm surprised it ran but I was even more surprised at what was going on",
-   "link": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/amd-ryzen-ai-halo-running-ergo.jpg",
-   "source": "XDA",
-   "sourceId": "xda",
-   "category": "android",
-   "published": "2026-12-19T15:30:20+00:00"
   },
   {
    "id": "782fed05baa3",
@@ -329,28 +593,6 @@
    "published": "2026-12-19T15:30:10+00:00"
   },
   {
-   "id": "614e151713a3",
-   "title": "Best and worst of iOS 27.3 [ Cult of Mac podcast 46]",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR252dnR5MWRUZUJvdUxrRXpqblNnUlNxVVZScVV4ek1FcWhtUGQwYW5GR2NCb0N6dklmd2xUYkxwc2oyU1hCUndjVDZKcUFhbDVfenNucTJZblM3emh6ZEpzbVVndUhlak5KYVRCdnVCTEZlNl9uTWFveWRNQ0RYcVYwNA?oc=5",
-   "image": null,
-   "source": "Cult of Mac",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T15:04:52+00:00"
-  },
-  {
-   "id": "1b1b677e079f",
-   "title": "5 Home Assistant automations that made my house smarter without adding a single device",
-   "summary": "Not all trigger-action rules require expensive sensors",
-   "link": "https://www.xda-developers.com/5-home-assistant-automations-that-made-my-house-smarter-without-adding-a-single-device/",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-automations-1.jpg",
-   "source": "XDA",
-   "sourceId": "xda",
-   "category": "android",
-   "published": "2026-12-19T15:00:19+00:00"
-  },
-  {
    "id": "21ea2b23b42f",
    "title": "How Much Would It Cost To Replace An Out-Of-Warranty iPhone Battery?",
    "summary": "",
@@ -360,28 +602,6 @@
    "sourceId": "gn-iphone",
    "category": "iphone",
    "published": "2026-12-19T15:00:00+00:00"
-  },
-  {
-   "id": "69f84794bddf",
-   "title": "iOS 27 Storage Crunch: Apple Intelligence Eats Up to 14GB, Disabling It Frees Over 12GB",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kZE94SDhzTFVzRnVuUFFwS2RhQUgxLS11a3VZR0ZacnlaNFJFTEZTMEhObGlvS3hQVm5wY0JmU0NOSlZQbHpNQXF6Q2lHR1AxdEx6ZHdLSjdxZmxjUU4yMFk5aDhVUHVTY0NFWm9IX25qWG11aFE?oc=5",
-   "image": null,
-   "source": "BigGo Finance",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T14:35:00+00:00"
-  },
-  {
-   "id": "44ff832ba184",
-   "title": "4 old CPUs that still hold their own in 2026",
-   "summary": "When it comes to silicon, old can still be gold",
-   "link": "https://www.xda-developers.com/4-old-cpus-that-still-hold-their-own-in-2026/",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/08/amd-ryzen-7-9700x-installed.jpg",
-   "source": "XDA",
-   "sourceId": "xda",
-   "category": "android",
-   "published": "2026-12-19T14:30:19+00:00"
   },
   {
    "id": "74085147a576",
@@ -494,17 +714,6 @@
    "published": "2026-12-19T12:51:18+00:00"
   },
   {
-   "id": "34ffb6b3fec3",
-   "title": "How to Turn Off True Tone on iPhone and Which Models Have It",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zdURpZlQyVnhISVRGeTlGLVl4UFlRNTlMY19IR3RpOW1tSnJ1U1JBM0JIWFlsVW9ReEFWMUM4NDBGTzNxcDR3QWhTZi1CTG9uMklUUDBicllTbG1nVVpwTm43cUxyTHpMMHQ4UmhkRHR5bExTY3M0?oc=5",
-   "image": null,
-   "source": "Digital Boom",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T12:47:48+00:00"
-  },
-  {
    "id": "25f3c4a84028",
    "title": "iPhone 15 and 16 users eligible for Apple settlement",
    "summary": "",
@@ -516,30 +725,8 @@
    "published": "2026-12-19T12:28:29+00:00"
   },
   {
-   "id": "cd9d1bd303a0",
-   "title": "People keep ditching Philips Hue for cheaper smart lights, but here's why I'm staying put",
-   "summary": "Everyone's talking about budget alternatives, but my 2012 Hue starter kit is still going strong",
-   "link": "https://www.androidpolice.com/people-keep-ditching-philips-hue-for-cheaper-alternatives/",
-   "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/20250331_223738-1.jpg",
-   "source": "Android Police",
-   "sourceId": "androidpolice",
-   "category": "android",
-   "published": "2026-12-19T12:00:10+00:00"
-  },
-  {
-   "id": "7b1076e9fef3",
-   "title": "Apple Ends Official Hardware Repairs for iPhone 6s Plus and XS Max as Both Models Hit Obsolete List",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcjlrcVNWT05ManRaOWFPMzdBaUt5ZXhlVG1JcjllcXRhUXJVTzlsZEN2elNOLWpxM1F5OVMwTm1IMFdCZTM0SzZRRHN0MklGVmxISkU1M2pWZWRlQ0hwT241R1VjeWt5anRhd2pteGNsTHhZOHc?oc=5",
-   "image": null,
-   "source": "BigGo Finance",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T11:55:00+00:00"
-  },
-  {
    "id": "d6ededcb03ef",
-   "title": "iPhone Ultra Fold? Apple Calls It iPhone Duo, $1,999",
+   "title": "iPhone Ultra Fold Is iPhone Duo: $1,999, 7.6-Inch Screen",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTnlNYjY3UWk5eGJ2ZWlyWHRSa2U3UGxnVkd4TWN6YXlKbHhkNnQySy1uTGN4TE5iSjNqRkFuem9UeUZYdTJMV3kyMXU5QW9DT1BzN3VlWDZTRkdWclJ0Z05pS1gxWUVab0JYX2pkYTFIMDhkN2pfWGxENThySVo5NV9pa2lhcWIxZ18zZmxSV3BuZWxKRFJCMUV3?oc=5",
    "image": null,
@@ -549,19 +736,8 @@
    "published": "2026-12-19T11:48:13+00:00"
   },
   {
-   "id": "5dde68bf5edb",
-   "title": "I stopped losing family plans in the group chat with this Google Keep trick",
-   "summary": "Here's how Google Keep keeps my whole family on the same page",
-   "link": "https://www.androidpolice.com/moved-family-plans-out-of-group-chat-into-google-keep/",
-   "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/08/hidden-google-keep-tricks.png",
-   "source": "Android Police",
-   "sourceId": "androidpolice",
-   "category": "android",
-   "published": "2026-12-19T11:30:10+00:00"
-  },
-  {
    "id": "93123c1b74d9",
-   "title": "iOS 27.4 Public Beta Adds Safari Search Options",
+   "title": "First iOS 27.4 Beta Introduces New Ways to Search in Safari and More",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhUTI1ZzVkNEZkV0VRY291aXY3ejRiS1M2czNoQnJYMnpDOG1XQUxvbjE3ZUtfVlpuQXJDQ09IS29ISFJna0RSekJIVkJ6UG9JQlpmbW51bjBiNlhYM3Y3bDlHVDFDQXRWVkVTMWhRNF8wNnNs?oc=5",
    "image": null,
@@ -569,17 +745,6 @@
    "sourceId": "gn-iphone",
    "category": "iphone",
    "published": "2026-12-19T11:00:00+00:00"
-  },
-  {
-   "id": "1bbdc6bd4bfb",
-   "title": "Deadline nearing for eligible iPhone users to file claim in $250M Apple settlement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDYxTjdGaktDeEM0b0E3Wmp4VTlFLUh5NUlZQlZzUG1SQ2pvb3VJSnp0clRfdTFPZWQ2S3ByMnJIV0VyR2FNMmVfNzhNV0loY0xvMEgtVE9JTDBsRVZVN1k3TnNnb3k5SlJ2NkhRbW1OZWtjcG5pRFc2c1NRcWYtYzQwVDQ0ZkxXMzdacEZyT0V1MFZKSzN3YldFWXBKMlZkUkhLNU1wYTbSAbwBQVVfeXFMTmtXWXNiU2tCVjBSajNMT2t1OWJLUV9pT1RJVnF5Sk53TEF0clJKWHoyTzRmTlc4NFF6SGNlcUhGTG5IUFNuREdVN2tLQXYxSmt2YUN1T1JXSkpza1J1M3hYdHRCUkJXc1RNQW9TVEthSlQ1d2JvTV9uM1dkR3l4MmtaUEtvckVkcjkya29YbGtseGNELUNwckk5SE92U3Y2b3NQTldjRXZGSjZOY1dNMXBoUnpHZW9KSFF1Zno?oc=5",
-   "image": null,
-   "source": "WTVG",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T10:35:00+00:00"
   },
   {
    "id": "1812f874ef30",
@@ -591,17 +756,6 @@
    "sourceId": "tomsguide",
    "category": "general",
    "published": "2026-12-19T10:30:00+00:00"
-  },
-  {
-   "id": "bc6b61241fea",
-   "title": "Apple iPhone settlement: You're running out of time to file a claim",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JblZ2NlQ0UUdZNFFJWlVGanQ4SGs0SVBsZnVWUVN3MVRSbnVLVkVkQ1lMV19uTklsbTlubmZNbDZQUmhQRnBOS1E3dkttLS1FWHhXZXdqT0I3cVZZZ2o3SktoWF9QOVdKdWFMaG9PbFh1Z294?oc=5",
-   "image": null,
-   "source": "Mashable",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T10:06:24+00:00"
   },
   {
    "id": "d77857e83056",
@@ -813,17 +967,6 @@
    "published": "2026-12-19T06:00:00+00:00"
   },
   {
-   "id": "1c0cf5478e30",
-   "title": "iPhone Price Increase: DRAM Up 322%, 30% More in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekNPb2libTh5NjVpM3E4dlZlLWQ5MnJuUDlPZWdBZ0RHSTFESHh5czdQZ3FfcXNIaEJxR0JOLTJid1gxZEJVUVNmT1RKVHM4LVBCNHNvOG01Vi1mU3BzaTZjQnpEZ01VU3pqMzdtSGhpZUV2d09OZlFDcDFILXNHXzdYZHhOTjFzWjlld0Y4S3ZtdmRXSnc?oc=5",
-   "image": null,
-   "source": "shattered.io",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T05:47:17+00:00"
-  },
-  {
    "id": "75d4670711c6",
    "title": "I made the same Christmas card with five AI image generators. Here’s how they turned out",
    "summary": "I used five AI image generators to create our holidays card. Here's how it worked and what they looked like.",
@@ -890,17 +1033,6 @@
    "published": "2026-12-19T01:54:37+00:00"
   },
   {
-   "id": "c49cb7a503a9",
-   "title": "Apple changes the status of two iPhone models from vintage to obsolete",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOekVxQVBMRVItVmRyR3I3VkVjOHI0SWsycVJ6Tm83VmFRWlpiWEpRTTZqcHBScjQ4NmhtMjd5ejRsVFVYV2JPM0lKc1NCQ2Y2Z3JsbVJmeGNfNDFDSWFqWWg5QU5pbGVVYUZxd0tYUVNrR3hscHltaVFtUUZFWWdKc2pVdm1IdFM4M2Z3WFNvMHJtUQ?oc=5",
-   "image": null,
-   "source": "PhoneArena",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-19T01:33:24+00:00"
-  },
-  {
    "id": "8b5cc7b3afe2",
    "title": "The iPhone Duo has an expiration date",
    "summary": "",
@@ -934,6 +1066,17 @@
    "published": "2026-12-19T00:00:00+00:00"
   },
   {
+   "id": "89b743c18288",
+   "title": "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZGxqV3ZEY3VLQXpTOThSYkFQSzdaeVZkLVhXYnRjSmxLTFpNZGsyTGtQVHBMQ3VZVDdtTnlVTjBLRlJSdXA5LXRQTld2R3RIOFhEX0h2WkcwaGdvMVkwY0RzQ0VBNDc2OU5sU3lZNFMtQlhZMDdzVVJZOHcxQ3BFc296SVF4d2Rpd3NxNHdVQ3BEZ0loN25tRVVtU0xQN2Y5TGQtYUw4bk1KNUd2OWNrMkpxZGtmc0ZTaFdyNGp1WmtONWV0M2xaeDkzZ1VZeVdM?oc=5",
+   "image": null,
+   "source": "Forbes",
+   "sourceId": "gn-iphone",
+   "category": "iphone",
+   "published": "2026-12-18T23:48:10+00:00"
+  },
+  {
    "id": "0bff91bf2fe7",
    "title": "Android Circuit: Galaxy S27 Ultra Specs, Amazon’s Alexa Tablet, Pixel 11a Details",
    "summary": "",
@@ -954,28 +1097,6 @@
    "sourceId": "9to5mac",
    "category": "iphone",
    "published": "2026-12-18T23:46:40+00:00"
-  },
-  {
-   "id": "7026477efd92",
-   "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFBrZTZseHA3V1FENGVEV1dPUnZ6YkMyelZOSC1Gbk1lZlFGUDhjUTFRZDFUYTdWNklNU0ZEYlJJZUdETE9LYVprb3RWby1BWjd2cGd6NGc5S0lPNzBYbUVBTTlQaWpBZC12MEtvMkUwYXZjdlc4RE1Gb0ZUMTB5dHpCTXhLQ2ZWRVhrcTktVUlHS1MyZ3hWT1VGa3g?oc=5",
-   "image": null,
-   "source": "Nasdaq",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-18T23:30:00+00:00"
-  },
-  {
-   "id": "f70ffffa488a",
-   "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR0gGiAUFVX3lxTE10LTZkdXNiOFhKZ3hrRUs1OHJiSlU5U3VkNThNUnFPcmFCZFJuZ2JYYmJBenBiRnBqNVo0eTU1amNOYjhjaEMxVDJkWkVhWk5NQS05VWlTdDAyWlNTSElYekR3UjdxMWtCelVoakRJT2RuamtiNHpOMm9HcXBwNUZZZXlsaXpnaEpwLUlEYktqR1g5bDFYb0plQXBEUG5HV3hOdw?oc=5",
-   "image": null,
-   "source": "GSMArena.com",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-18T22:51:02+00:00"
   },
   {
    "id": "7fcc188aae20",
@@ -1418,6 +1539,17 @@
    "published": "2026-12-18T15:37:47+00:00"
   },
   {
+   "id": "fd56b4a3599a",
+   "title": "Android 18: Features, release date, supported devices, and everything else we know",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbzFNOG1YTGoyX2EtSF9UZGRJX0RHNXZDNTdXQURxdHM0SDBoMnA3WHpYSEtnRUVycEVNd0F4WEFWLTg3QWFXRHpuMlhITi14WnNjQkh5T0Jfa1h1YjdMUWt3?oc=5",
+   "image": null,
+   "source": "Android Authority",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-18T15:17:00+00:00"
+  },
+  {
    "id": "3e3abb315032",
    "title": "iOS 27.3 adds new features in six iPhone apps, details here",
    "summary": "iOS 27.3 is a big update for new iPhone features, including additions that span six built-in Apple apps. Here’s what’s new. more…",
@@ -1449,17 +1581,6 @@
    "sourceId": "gn-android",
    "category": "android",
    "published": "2026-12-18T15:00:16+00:00"
-  },
-  {
-   "id": "b3addc992567",
-   "title": "How to watch 'The Other Bennet Sister: Becoming Mrs Hayward' online for *FREE* — stream the Christmas special from anywhere",
-   "summary": "Dive into this cozy Christmas special — here's how to watch 'The Other Bennet Sister: Becoming Mrs Hayward' from anywhere.",
-   "link": "https://www.tomsguide.com/entertainment/streaming/how-to-watch-the-other-bennet-sister-becoming-mrs-hayward",
-   "image": "https://cdn.mos.cms.futurecdn.net/HNJV48tbunXVZByYNSr3FM-1920-80.jpg",
-   "source": "Tom's Guide",
-   "sourceId": "tomsguide",
-   "category": "general",
-   "published": "2026-12-18T15:00:00+00:00"
   },
   {
    "id": "25f4dff84cfd",
@@ -1583,17 +1704,6 @@
    "published": "2026-12-18T12:19:08+00:00"
   },
   {
-   "id": "dbde3b05ba3b",
-   "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max: Is Apple Worth $400 More?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQREozUGVxOXVLWENSYzJDYTJEbzBvWTljOHVmemY3VlIwdjAwNHdQUXJVZkVwc2dQUDRKVi1fdGRGcUxWTGRCd2JQUXo2Ui1LeUU2OHNCejViSk9fRW1hQ09DWDN1cHlvQzBKZmY2TFdIUEJsTUVTVS1WR2ZQOHBTUUZmSTFKUQ?oc=5",
-   "image": null,
-   "source": "TechRepublic",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-18T12:13:36+00:00"
-  },
-  {
    "id": "31c79d63d792",
    "title": "Google keeps updating the Pixel 11 Pro's notification LED without fixing its biggest flaw",
    "summary": "",
@@ -1603,6 +1713,17 @@
    "sourceId": "gn-android",
    "category": "android",
    "published": "2026-12-18T11:30:15+00:00"
+  },
+  {
+   "id": "994234481878",
+   "title": "Sky Mobile offers free gifts with Samsung Galaxy, Google Pixel smartphones",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLS1kSG1zV253WkItY1oxcVRiQUlYcEZaMjh0RHprdTVRUS1TbU5Gbl9yUFhlaDJhY3hSUUEwd0Vzb2N1S3ZKb1NxZVZzMFNoNnpmZC00WkRjcFFrTFVlMUFRZ1hwdFRvQld5ZmdTV2FadTUtc3VpN3Q0Zjk5WHhWMFRtZE9JN1QyVm9jWUVrNV90aS1tUm9LSWpLN2Y4cTJYWGFTVlhaTDZ6eG9MYlA2RkFfVmhJQms?oc=5",
+   "image": null,
+   "source": "Telecompaper",
+   "sourceId": "gn-android",
+   "category": "android",
+   "published": "2026-12-18T11:22:34+00:00"
   },
   {
    "id": "11c8174184b5",
@@ -1647,17 +1768,6 @@
    "sourceId": "gn-android",
    "category": "android",
    "published": "2026-12-18T10:03:51+00:00"
-  },
-  {
-   "id": "d38e342d95fe",
-   "title": "Pixel 11 vs Pixel 10a: Google’s Holiday Sale Leaves Just $50 Between 256GB Models",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DVVIzODl4elQ2Qk9UaFVSQl9oLXhPa1hfSEl1MHdFUDdkQ2cyLWo2a1RHRWJrcy1sSnViX1ZwVDV5MVBaYUdxQ1ByR0dwaC1Pa2d3dV9yaHZCUk5sbkZjSGdISzItVWNnaFBYMTE4RG53UQ?oc=5",
-   "image": null,
-   "source": "TechRepublic",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-18T10:03:30+00:00"
   },
   {
    "id": "eb2b64fc042d",
@@ -1735,105 +1845,6 @@
    "sourceId": "9to5mac",
    "category": "iphone",
    "published": "2026-12-17T23:25:09+00:00"
-  },
-  {
-   "id": "f8b75c8ed9f6",
-   "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
-   "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year. more…",
-   "link": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "source": "9to5Mac",
-   "sourceId": "9to5mac",
-   "category": "iphone",
-   "published": "2026-12-17T22:38:11+00:00"
-  },
-  {
-   "id": "ad43be10d2cf",
-   "title": "Apple iOS 27.3.1: Unexpected iPhone Update Already Underway",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXN1aVJQd25GUE9OdFFlUnQwVl9XazhfYWo4Z2d2X3ZhVGdSWVY3SFM2WFdNbzc2ME04aWttZWlfVzd3S3NpNXRZejZCRmZxVUNwTGxaemw1SlZiQUF6VE9TUXFMNTBDZTZ4VVM0Q2lmU05NWDQzYnM0OEFBNDNwVTU0R3VjZUhYeGg2Ykxoc3FqZzFySGk5U1FFakw4QVBIeUpCRS0tUnowMmtKdVE?oc=5",
-   "image": null,
-   "source": "Forbes",
-   "sourceId": "gn-iphone",
-   "category": "iphone",
-   "published": "2026-12-17T22:18:46+00:00"
-  },
-  {
-   "id": "244c83c6b3fc",
-   "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
-   "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details. more…",
-   "link": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "source": "9to5Mac",
-   "sourceId": "9to5mac",
-   "category": "iphone",
-   "published": "2026-12-17T22:14:07+00:00"
-  },
-  {
-   "id": "8b5d50f354d8",
-   "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
-   "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his…",
-   "link": "https://9to5mac.com/2026/12/17/happy-hour-621/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "source": "9to5Mac",
-   "sourceId": "9to5mac",
-   "category": "iphone",
-   "published": "2026-12-17T22:01:11+00:00"
-  },
-  {
-   "id": "7f545c4f36dd",
-   "title": "5 free apps that gave my Samsung Galaxy the Pixel experience without rooting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3EtWGY4OVc3S0M3QVd5bkNGZ242blZ0eGlhaHZUOWlZckc0UjJnR2NLSUF1Ml84SXZ5SXB3eU03eGJHaXhrWTJYWmNMZFlNYmYzOEx1NUtPakg5UXNOYjN2ZHVHenozcnhwMmlzZGVKRWIyeFdleFBVRWxIVHlJNXpzNXJpdw?oc=5",
-   "image": null,
-   "source": "Android Police",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-17T22:00:10+00:00"
-  },
-  {
-   "id": "ef874ec86b57",
-   "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03UkRnODV0VkNCUHExNVJwdWNpQzlNMFpwTHNhR1BxOTB4Z1NPQmhtUUFvT3N3NGFXWUJ0SUs0OExGZVAtRTBobGNKQXk4N3pJa2lfOHkwdmRtS0Y5b0tYQTFvdEd4NXNKMEUwYXFwWnByMjNzMEE?oc=5",
-   "image": null,
-   "source": "9to5Google",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-17T21:54:00+00:00"
-  },
-  {
-   "id": "70dbc77fbdc2",
-   "title": "Google releases Android 18 Beta 2 for Pixel phones",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxLU1BcHFNQ3plOVpnUWFmbjdFUUhab1ZhemoxZUU3dEQzVlFkajRDTHJ2QzNNSUgyb3hTT05tMmp3bURmTVpVUFN3LWczX0dqbTItV0QyWEJnbWVKOVpXeVBqZXZnTm01a2Ew?oc=5",
-   "image": null,
-   "source": "Android Authority",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-17T21:26:00+00:00"
-  },
-  {
-   "id": "d85f1f3fea14",
-   "title": "Android 18 Beta 2 Released for Pixel Phones!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRTZfTFBKbDhFZmNzbmFTV2Zpa0hSR1dMN0phdUswV1htZHk5UmFkQUowLXJBQ3B4RnR2WWpwR1J6Snotemc0TUV0Z3pGQXByQ1I3YTk2OWF0Z1ZnOVdEZGUxaFZHMjVkckVUNjVPcnVrUmlnRmEwZkRoeDBqakRRUmRjUWF6a190RXc?oc=5",
-   "image": null,
-   "source": "Droid Life",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-17T21:16:52+00:00"
-  },
-  {
-   "id": "8376a982103f",
-   "title": "The Pixel 10a has me believing in flagship killers again",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTZCOEdQMTh6eG1SMmVUOC1heGV1a1p4NVpvMXBxTURfYmp6T21pa2M0MGNnRERpeDRYMHVkRmhGY1NBX1FpclRrc1p3NFFYNDJ3SWIxMWhJVzNsSVRxX0l3ZE9WMlFwdVlDT0Z2WVhGa1RZSmRtVWgzN1FsM3JXd1YzUnhQNlpUYXBN?oc=5",
-   "image": null,
-   "source": "MakeUseOf",
-   "sourceId": "gn-android",
-   "category": "android",
-   "published": "2026-12-17T20:45:16+00:00"
   },
   {
    "id": "96ddd8e48bbe",
