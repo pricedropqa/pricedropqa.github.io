@@ -2,7 +2,7 @@ name: Update tech news
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17 */6 * * *"   # every 6 hours (was every 30 minutes; GitHub frowns on very frequent jobs)
   workflow_dispatch:
 
 permissions:
